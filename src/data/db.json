@@ -1,0 +1,280 @@
+{
+  "users": [
+    {
+      "id": "local",
+      "user_id": "local",
+      "full_name": "user",
+      "username": "user",
+      "email": "user@example.com",
+      "phone": "",
+      "avatar": "lady-vip",
+      "security_id": "SEC-7026",
+      "balance": 942.6999999999971,
+      "bonus_balance": 1300,
+      "referral_code": "TNZ_USER_924",
+      "referred_by": "",
+      "vip_level": "1",
+      "status": "Active",
+      "kyc_status": "Approved",
+      "created_at": "2026-07-04T17:59:37.302Z",
+      "balance_version": 2566,
+      "rigged_loss_active": false,
+      "dailyStreak": 1,
+      "lastCheckedInAt": "2026-07-17T06:31:36.480Z",
+      "checkedInToday": true,
+      "balanceVersion": 2453
+    }
+  ],
+  "deposits": [],
+  "withdrawals": [],
+  "referrals": [],
+  "vip_levels_config": [
+    {
+      "level": "Bronze",
+      "req_deposit": 0,
+      "req_turnover": 0,
+      "reward_percentage": 1,
+      "max_daily_withdraw": 50000
+    },
+    {
+      "level": "Silver",
+      "req_deposit": 10000,
+      "req_turnover": 50000,
+      "reward_percentage": 2,
+      "max_daily_withdraw": 100000
+    },
+    {
+      "level": "Gold",
+      "req_deposit": 50000,
+      "req_turnover": 250000,
+      "reward_percentage": 5,
+      "max_daily_withdraw": 250000
+    },
+    {
+      "level": "Platinum",
+      "req_deposit": 200000,
+      "req_turnover": 1000000,
+      "reward_percentage": 8,
+      "max_daily_withdraw": 500000
+    },
+    {
+      "level": "Diamond",
+      "req_deposit": 1000000,
+      "req_turnover": 5000000,
+      "reward_percentage": 12,
+      "max_daily_withdraw": 1000000
+    }
+  ],
+  "games": [
+    {
+      "id": "aviator",
+      "name": "Aviator",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 98.7,
+      "house_edge": 1.3,
+      "live_players": 4820,
+      "odds_multiplier": 100
+    },
+    {
+      "id": "chicken-road",
+      "name": "Crossfire Chicken",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 97.5,
+      "house_edge": 2.5,
+      "live_players": 3240,
+      "odds_multiplier": 10
+    },
+    {
+      "id": "roulette",
+      "name": "Lightning Roulette",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 97.3,
+      "house_edge": 2.7,
+      "live_players": 7850,
+      "odds_multiplier": 35
+    },
+    {
+      "id": "neon-roulette",
+      "name": "Neon Roulette",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 98.4,
+      "house_edge": 1.6,
+      "live_players": 4890,
+      "odds_multiplier": 35
+    },
+    {
+      "id": "mines-outpost",
+      "name": "Mines Outpost",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 98.2,
+      "house_edge": 1.8,
+      "live_players": 5410,
+      "odds_multiplier": 24
+    },
+    {
+      "id": "plinko-strike",
+      "name": "Plinko Strike",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 97.9,
+      "house_edge": 2.1,
+      "live_players": 2910,
+      "odds_multiplier": 1000
+    },
+    {
+      "id": "andar-bahar",
+      "name": "Andar Bahar",
+      "category": "casino",
+      "image": "",
+      "enabled": true,
+      "rtp": 97.5,
+      "house_edge": 2.5,
+      "live_players": 8940,
+      "odds_multiplier": 2
+    },
+    {
+      "id": "jhandi-munda",
+      "name": "Jhandi Munda",
+      "category": "dice",
+      "image": "",
+      "enabled": true,
+      "rtp": 98.1,
+      "house_edge": 1.9,
+      "live_players": 4890,
+      "odds_multiplier": 15
+    },
+    {
+      "id": "ludo-dice",
+      "name": "Ludo Dice",
+      "category": "dice",
+      "image": "",
+      "enabled": true,
+      "rtp": 98.5,
+      "house_edge": 1.5,
+      "live_players": 5120,
+      "odds_multiplier": 10
+    }
+  ],
+  "notifications": [],
+  "audit_logs": [
+    {
+      "id": "aud-adm-3462",
+      "action": "WALLET_MODIFICATION",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Injected ₹50000 for User UUID local",
+      "timestamp": "2026-07-17T06:43:33.464Z"
+    },
+    {
+      "id": "aud-adm-6146",
+      "action": "SET_GAME_OUTCOME_MODE",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Changed outcome mode for \"MINES-OUTPOST\" to \"STANDARD\"",
+      "timestamp": "2026-07-10T05:33:36.146Z"
+    },
+    {
+      "id": "aud-adm-2054",
+      "action": "SET_OUTCOME_MODE",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Changed system RTP control mode to \"STANDARD\"",
+      "timestamp": "2026-07-10T05:33:22.054Z"
+    },
+    {
+      "id": "aud-adm-4945",
+      "action": "SET_OUTCOME_MODE",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Changed system RTP control mode to \"FORCE_WIN\"",
+      "timestamp": "2026-07-10T05:29:44.946Z"
+    },
+    {
+      "id": "aud-adm-4914",
+      "action": "SET_GAME_OUTCOME_MODE",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Changed outcome mode for \"MINES-OUTPOST\" to \"FORCE_WIN\"",
+      "timestamp": "2026-07-10T05:29:34.915Z"
+    },
+    {
+      "id": "aud-adm-8218",
+      "action": "WALLET_MODIFICATION",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Injected ₹1000 for User UUID local",
+      "timestamp": "2026-07-10T05:27:18.218Z"
+    },
+    {
+      "id": "aud-adm-0683",
+      "action": "WALLET_MODIFICATION",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Injected ₹1000 for User UUID 99757fe3-caab-42a4-b71c-e63ec4f52e1c",
+      "timestamp": "2026-07-10T05:26:50.683Z"
+    },
+    {
+      "id": "aud-adm-4468",
+      "action": "UPDATE_DEPOSIT_UPI",
+      "admin_user": "user",
+      "ip_address": "127.0.0.1",
+      "device_info": "Changed Deposit UPI credentials: UPI ID = 6000000000@ybl, Receiver Name = RoyalWinPro",
+      "timestamp": "2026-07-10T05:20:34.468Z"
+    },
+    {
+      "id": "log-406637",
+      "action": "Failed admin login attempt as: super_admin",
+      "admin_user": "Anonymous",
+      "ip_address": "127.0.0.1",
+      "device_info": "node-fetch",
+      "timestamp": "2026-06-29T04:13:26.637Z"
+    }
+  ],
+  "global_settings": {
+    "referral_commission_percentage": 10,
+    "referral_signup_bonus_referrer": 250,
+    "referral_signup_bonus_referee": 1000,
+    "automatic_deposit_approval": false,
+    "hero_cta_type": "deposit",
+    "hero_poster_url": "",
+    "hero_heading": "",
+    "hero_subheading": "",
+    "deposit_upi_id": "6000000000@ybl",
+    "deposit_receiver_name": "RoyalWinPro",
+    "game_outcome_control_mines-outpost": "standard",
+    "game_outcome_control": "standard"
+  },
+  "hero_images": [],
+  "game_icons": [],
+  "banners": [],
+  "logos": [],
+  "wallets": [
+    {
+      "id": "local",
+      "balance": 1000,
+      "bonus_balance": 100,
+      "balance_version": 1
+    }
+  ],
+  "profiles": [
+    {
+      "id": "local",
+      "username": "user",
+      "avatar": "lady-vip",
+      "vip_level": "1",
+      "status": "active",
+      "rigged_loss_active": false
+    }
+  ]
+}

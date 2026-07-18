@@ -1,0 +1,261 @@
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700;800;900&family=Rajdhani:wght@600;700&family=Cinzel:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "SF Pro Display", "Inter", ui-sans-serif, sans-serif;
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-rajdhani: "Rajdhani", sans-serif;
+  --font-serif: "Cinzel", Georgia, serif;
+}
+
+/* Custom design layers and utilities */
+@layer utilities {
+  .casino-gradient {
+    background: linear-gradient(135deg, #0b0c10 0%, #111215 50%, #1a1c22 100%);
+  }
+  .casino-panel-gradient {
+    background: linear-gradient(180deg, #16171d 0%, #0c0d10 100%);
+  }
+  .premium-green-gradient {
+    background: linear-gradient(135deg, #10B981 0%, #064e3b 100%);
+  }
+  .premium-green-text-gradient {
+    background: linear-gradient(135deg, #FFFFFF 0%, #10B981 50%, #064e3b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .glow-neon-green {
+    box-shadow: 0 0 25px rgba(16, 185, 129, 0.45), 0 0 8px rgba(16, 185, 129, 0.2);
+  }
+  .glow-gold {
+    box-shadow: 0 0 25px rgba(245, 158, 11, 0.45), 0 0 8px rgba(245, 158, 11, 0.2);
+  }
+  .glow-neon-green {
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.5), 0 0 8px rgba(34, 197, 94, 0.25);
+  }
+  .glow-neon-cyan {
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.55), 0 0 8px rgba(6, 182, 212, 0.3);
+  }
+  .glow-neon-purple {
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.55), 0 0 8px rgba(168, 85, 247, 0.3);
+  }
+  .glow-neon-green-heavy {
+    box-shadow: 0 0 35px rgba(16, 185, 129, 0.7), 0 0 12px rgba(16, 185, 129, 0.4);
+    border-color: rgba(239, 68, 68, 0.6) !important;
+  }
+  .glow-gold-heavy {
+    box-shadow: 0 0 35px rgba(245, 158, 11, 0.7), 0 0 12px rgba(245, 158, 11, 0.4);
+    border-color: rgba(245, 158, 11, 0.6) !important;
+  }
+  .glow-neon-cyan-heavy {
+    box-shadow: 0 0 35px rgba(6, 182, 212, 0.8), 0 0 12px rgba(6, 182, 212, 0.4);
+    border-color: rgba(6, 182, 212, 0.7) !important;
+  }
+  .glow-neon-green-heavy {
+    box-shadow: 0 0 35px rgba(34, 197, 94, 0.8), 0 0 12px rgba(34, 197, 94, 0.4);
+    border-color: rgba(34, 197, 94, 0.7) !important;
+  }
+  .text-glow-neon-green {
+    text-shadow: 0 0 12px rgba(16, 185, 129, 0.95), 0 0 4px rgba(16, 185, 129, 0.5);
+  }
+  .text-glow-gold {
+    text-shadow: 0 0 14px rgba(245, 158, 11, 0.95), 0 0 4px rgba(245, 158, 11, 0.5);
+  }
+  .text-glow-neon-cyan {
+    text-shadow: 0 0 14px rgba(6, 182, 212, 0.95), 0 0 4px rgba(6, 182, 212, 0.5);
+  }
+  .text-glow-neon-green {
+    text-shadow: 0 0 14px rgba(34, 197, 94, 1), 0 0 4px rgba(34, 197, 94, 0.6);
+  }
+  .glass-panel {
+    background: rgba(18, 20, 26, 0.65);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(16, 185, 129, 0.22);
+  }
+  .glass-panel-heavy {
+    background: rgba(12, 14, 18, 0.92);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+  }
+  .skeuo-btn-green {
+    background: linear-gradient(180deg, #10B981 0%, #065f46 100%);
+    border-top: 1.5px solid #a7f3d0;
+    border-bottom: 3.5px solid #064e3b;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.35);
+    transition: all 0.1s ease-in-out;
+  }
+  .skeuo-btn-green:active {
+    transform: translateY(2px);
+    border-bottom-width: 1.5px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+  }
+  .skeuo-btn-gold {
+    background: linear-gradient(180deg, #34d399 0%, #065f46 100%);
+    border-top: 1.5px solid #a7f3d0;
+    border-bottom: 3.5px solid #064e3b;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.35);
+    transition: all 0.1s ease-in-out;
+  }
+  .skeuo-btn-gold:active {
+    transform: translateY(2px);
+    border-bottom-width: 1.5px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+  }
+  .skeuo-btn-dark {
+    background: linear-gradient(180deg, #22252e 0%, #0f1014 100%);
+    border-top: 1px solid rgba(16, 185, 129, 0.25);
+    border-bottom: 3px solid #06070a;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+    transition: all 0.1s ease-in-out;
+  }
+  .skeuo-btn-dark:active {
+    transform: translateY(1.5px);
+    border-bottom-width: 1px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Animations */
+@keyframes coinFloat {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% { transform: translateY(-120px) rotate(360deg); opacity: 0; }
+}
+
+@keyframes marquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.coin-animate {
+  animation: coinFloat 2.8s linear infinite;
+}
+
+.animate-marquee {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: marquee 30s linear infinite;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Completely hide scrollbars globally on all scrollable elements */
+* {
+  scrollbar-width: none !important; /* Firefox */
+  -ms-overflow-style: none !important;  /* IE and Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none !important; /* Chrome, Safari and Opera */
+}
+
+html, body, #root {
+  background-color: #0b0c0e;
+  color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden !important;
+  position: relative;
+}
+
+/* Hide header on mobile devices when search input is focused to maximize screen area and prevent overlap */
+@media (max-width: 768px) {
+  body.search-active header {
+    display: none !important;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Premium Deposit Button Custom Laser & Glow Animation */
+.deposit-btn-premium {
+  position: relative;
+  overflow: hidden;
+  animation: buttonGlow 3.5s infinite linear;
+}
+
+.deposit-btn-track {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 50%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-50%);
+  pointer-events: none;
+  border-radius: 99px;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.deposit-btn-laser {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 16px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7) 50%, #FFFFFF 100%);
+  filter: drop-shadow(0 0 2px #FFFFFF) drop-shadow(0 0 4px var(--laser-glow, rgba(255, 226, 89, 0.5)));
+  animation: laserSweep 3.5s infinite linear;
+}
+
+@keyframes laserSweep {
+  0% {
+    left: -20px;
+    opacity: 0;
+  }
+  2% {
+    opacity: 0.8;
+  }
+  68% {
+    left: 100%;
+    opacity: 0.8;
+  }
+  71%, 100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes buttonGlow {
+  0%, 68% {
+    box-shadow: 0 1px 4px var(--btn-glow-1, rgba(255, 167, 81, 0.15));
+    filter: brightness(1);
+  }
+  /* Laser hits the end at 68-70%, subtler flare-up for exactly 1 second */
+  70% {
+    box-shadow: 0 0 10px var(--btn-glow-2, rgba(255, 167, 81, 0.4)), 0 0 4px var(--laser-glow, rgba(255, 226, 89, 0.2));
+    filter: brightness(1.05);
+  }
+  80% {
+    box-shadow: 0 0 14px var(--btn-glow-3, rgba(255, 167, 81, 0.55)), 0 0 6px var(--laser-glow, rgba(255, 226, 89, 0.3));
+    filter: brightness(1.08);
+  }
+  95% {
+    box-shadow: 0 0 10px var(--btn-glow-2, rgba(255, 167, 81, 0.4)), 0 0 4px var(--laser-glow, rgba(255, 226, 89, 0.2));
+    filter: brightness(1.05);
+  }
+  98%, 100% {
+    box-shadow: 0 1px 4px var(--btn-glow-1, rgba(255, 167, 81, 0.15));
+    filter: brightness(1);
+  }
+}
+
